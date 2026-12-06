@@ -1,0 +1,126 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  rust-suite:
+    name: Deterministic Suite (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Check formatting
+        run: cargo fmt --all -- --check
+
+      - name: Run strict Clippy lints
+        run: cargo clippy --workspace --all-targets --locked -- -D warnings
+
+      - name: Run deterministic offline test suite
+        run: cargo test --workspace --locked --release
+
+      - name: Verify embedded policy provenance (Python 3.11+ stdlib)
+        shell: bash
+        run: python3 scripts/sync-policies.py --check || python scripts/sync-policies.py --check
+
+  linux-oracle-parity:
+    name: Linux GNU / auditwheel / abidiff Parity
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install GNU binutils, abigail-tools, and auditwheel
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends binutils gcc g++ abigail-tools patchelf
+          python3 -m pip install --upgrade auditwheel
+
+      - name: Build release binary
+        run: cargo build --locked --release -p binvet-cli
+
+      - name: Execute differential oracle parity gate
+        run: bash tests/linux_oracle_parity.sh
+
+  action-dogfood:
+    name: Dogfood GitHub Action (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate local baseline & candidate wheels (offline)
+        shell: bash
+        run: |
+          PY_BIN=$(command -v python3 || command -v python)
+          "$PY_BIN" - << 'PYEOF'
+          import base64, hashlib, pathlib, zipfile
+
+          def write_pure_wheel(out_dir: str, ver: str) -> None:
+              d = pathlib.Path(out_dir)
+              d.mkdir(parents=True, exist_ok=True)
+              whl = d / f"dogfood_pkg-{ver}-py3-none-any.whl"
+              code = f"__version__ = '{ver}'\n".encode()
+              meta = f"Metadata-Version: 2.1\nName: dogfood-pkg\nVersion: {ver}\nRequires-Python: >=3.10\n\n".encode()
+              wheel = b"Wheel-Version: 1.0\nGenerator: ci\nRoot-Is-Purelib: true\nTag: py3-none-any\n\n"
+              def row(p: str, b: bytes) -> str:
+                  h = base64.urlsafe_b64encode(hashlib.sha256(b).digest()).rstrip(b"=").decode()
+                  return f"{p},sha256={h},{len(b)}"
+              di = f"dogfood_pkg-{ver}.dist-info"
+              rec = "\n".join([
+                  row("dogfood_pkg/__init__.py", code),
+                  row(f"{di}/METADATA", meta),
+                  row(f"{di}/WHEEL", wheel),
+                  f"{di}/RECORD,,",
+              ]).encode() + b"\n"
+              with zipfile.ZipFile(whl, "w", zipfile.ZIP_DEFLATED) as zf:
+                  zf.writestr("dogfood_pkg/__init__.py", code)
+                  zf.writestr(f"{di}/METADATA", meta)
+                  zf.writestr(f"{di}/WHEEL", wheel)
+                  zf.writestr(f"{di}/RECORD", rec)
+
+          write_pure_wheel("ci-baseline", "1.0.0")
+          write_pure_wheel("ci-dist", "1.1.0")
+          PYEOF
+
+      - name: Run local action.yml against local baseline
+        id: check
+        uses: ./
+        with:
+          path: "ci-dist/*.whl"
+          against: "ci-baseline"
+
+      - name: Assert COMPATIBLE verdict output
+        shell: bash
+        run: |
+          test "${{ steps.check.outputs.status }}" = "COMPATIBLE"
+          test -f "${{ steps.check.outputs.json-report }}"

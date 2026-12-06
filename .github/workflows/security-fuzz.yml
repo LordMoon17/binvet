@@ -1,0 +1,43 @@
+name: Security & Adversarial Parsers
+
+on:
+  push:
+    branches: ["main"]
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+    inputs:
+      run_live_pypi_smoke:
+        description: "Run optional live PyPI PEP 691 network smoke test"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  adversarial-campaigns:
+    name: ZIP/ZIP64 & ELF Adversarial Campaigns
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Run 150k+ ZIP64 & ELF mutation/truncation tests with RSS check
+        run: |
+          /usr/bin/time -v cargo test --locked --release -p binvet-archive --test adversarial_zip
+          /usr/bin/time -v cargo test --locked --release -p binvet-elf --test elf_adversarial_and_parity
+
+  live-pypi-smoke:
+    name: Optional Live PyPI Smoke Test
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.run_live_pypi_smoke == true }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Execute isolated live PyPI PEP 691 test
+        run: cargo test --locked --release -p binvet-pypi --test mock_pep691_and_crypto_barrier -- --ignored

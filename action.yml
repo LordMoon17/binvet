@@ -1,0 +1,117 @@
+name: "binvet — Pre-Publish Wheel & ELF Compatibility Gate"
+description: "Verify Python wheel release matrices, GLIBC/GLIBCXX/manylinux floors, $ORIGIN vendoring, and ELF ABI surfaces without executing code."
+author: "Mavren (LordMoon17)"
+branding:
+  icon: "shield"
+  color: "blue"
+
+inputs:
+  path:
+    description: "Candidate wheel/library path, directory, or glob (e.g. 'dist/*.whl')"
+    required: false
+    default: "dist/*.whl"
+  against:
+    description: "Baseline source ('pypi', 'pypi:<pkg>', 'pypi:<pkg>@<ver>', local path, or '' for standalone audit)"
+    required: false
+    default: "pypi"
+  mode:
+    description: "Comparison mode ('auto', 'wheel', 'shared-lib')"
+    required: false
+    default: "auto"
+  fail-on:
+    description: "Comma-separated failure policies"
+    required: false
+    default: "matrix-drop,floor-bump,unvendored-dep,missing-pyinit,abi3-violation,soname-break,removed-export,broken-wheel"
+  allow-external:
+    description: "Comma- or space-separated external DT_NEEDED libraries allowed (e.g. 'libcuda.so.1')"
+    required: false
+    default: ""
+  baseline-channel:
+    description: "PyPI release channel when unpinned ('stable' or 'pre')"
+    required: false
+    default: "stable"
+  require-baseline:
+    description: "Fail if no baseline release exists ('true' or 'false')"
+    required: false
+    default: "false"
+  index-url:
+    description: "PEP 691 Simple API index URL"
+    required: false
+    default: "https://pypi.org/simple/"
+  offline:
+    description: "Disable network access and use local cache exclusively ('true' or 'false')"
+    required: false
+    default: "false"
+
+outputs:
+  status:
+    description: "Overall gate verdict (COMPATIBLE, STANDALONE_OK, or REGRESSION_DETECTED)"
+    value: ${{ steps.gate.outputs.status }}
+  json-report:
+    description: "Filesystem path to the generated report-v1 JSON file"
+    value: ${{ steps.gate.outputs.json_report }}
+
+runs:
+  using: "composite"
+  steps:
+    - name: Resolve or build binvet binary
+      id: setup
+      shell: bash
+      run: |
+        set -euo pipefail
+        if [ -n "${BINVET_BIN:-}" ] && [ -x "${BINVET_BIN}" ]; then
+          echo "bin=${BINVET_BIN}" >> "$GITHUB_OUTPUT"
+          exit 0
+        fi
+        if command -v binvet >/dev/null 2>&1; then
+          echo "bin=$(command -v binvet)" >> "$GITHUB_OUTPUT"
+          exit 0
+        fi
+        cargo build --locked --release --manifest-path "${GITHUB_ACTION_PATH}/Cargo.toml" -p binvet-cli
+        if [ -f "${GITHUB_ACTION_PATH}/target/release/binvet.exe" ]; then
+          echo "bin=${GITHUB_ACTION_PATH}/target/release/binvet.exe" >> "$GITHUB_OUTPUT"
+        else
+          echo "bin=${GITHUB_ACTION_PATH}/target/release/binvet" >> "$GITHUB_OUTPUT"
+        fi
+
+    - name: Run binvet compatibility gate
+      id: gate
+      shell: bash
+      env:
+        INPUT_PATH: ${{ inputs.path }}
+        INPUT_AGAINST: ${{ inputs.against }}
+        INPUT_MODE: ${{ inputs.mode }}
+        INPUT_FAIL_ON: ${{ inputs.fail-on }}
+        INPUT_ALLOW_EXT: ${{ inputs.allow-external }}
+        INPUT_CHANNEL: ${{ inputs.baseline-channel }}
+        INPUT_REQ_BASE: ${{ inputs.require-baseline }}
+        INPUT_INDEX_URL: ${{ inputs.index-url }}
+        INPUT_OFFLINE: ${{ inputs.offline }}
+      run: |
+        set -uo pipefail
+        REPORT_FILE="${RUNNER_TEMP:-/tmp}/binvet-report.json"
+        ARGS=("check" "$INPUT_PATH" "--mode" "$INPUT_MODE" "--fail-on" "$INPUT_FAIL_ON" "--baseline-channel" "$INPUT_CHANNEL" "--index-url" "$INPUT_INDEX_URL" "--format" "github" "--json-out" "$REPORT_FILE")
+        if [ -n "$INPUT_AGAINST" ]; then
+          ARGS+=("--against" "$INPUT_AGAINST")
+        fi
+        if [ -n "$INPUT_ALLOW_EXT" ]; then
+          ARGS+=("--allow-external" "$INPUT_ALLOW_EXT")
+        fi
+        if [ "$INPUT_REQ_BASE" = "true" ]; then
+          ARGS+=("--require-baseline")
+        fi
+        if [ "$INPUT_OFFLINE" = "true" ]; then
+          ARGS+=("--offline")
+        fi
+
+        "${{ steps.setup.outputs.bin }}" "${ARGS[@]}"
+        EXIT_CODE=$?
+
+        echo "json_report=${REPORT_FILE}" >> "$GITHUB_OUTPUT"
+        if [ -f "$REPORT_FILE" ]; then
+          VERDICT=$(grep -o '"verdict"[[:space:]]*:[[:space:]]*"[^"]*"' "$REPORT_FILE" | head -n 1 | sed 's/.*"verdict"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/')
+          echo "status=${VERDICT:-UNKNOWN}" >> "$GITHUB_OUTPUT"
+        else
+          echo "status=ERROR" >> "$GITHUB_OUTPUT"
+        fi
+        exit "$EXIT_CODE"

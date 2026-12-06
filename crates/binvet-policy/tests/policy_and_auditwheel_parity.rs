@@ -334,9 +334,46 @@ fn musllinux_soname_mapping_blacklist_and_abi3_checks() {
 
 #[test]
 fn optional_real_corpus_100_percent_auditwheel_6_8_2_parity() {
+    const CORPUS_MANIFEST: &str = include_str!("../../../tests/corpus_manifest.json");
+    let manifest_val: Result<serde_json::Value, _> = serde_json::from_str(CORPUS_MANIFEST);
+    assert!(
+        manifest_val.is_ok(),
+        "tests/corpus_manifest.json must be valid JSON"
+    );
+
     let Ok(real_dir) = std::env::var("BINVET_REAL_CORPUS_DIR") else {
         return;
     };
+    if let Ok(doc) = manifest_val {
+        if let Some(items) = doc.get("artifacts").and_then(serde_json::Value::as_array) {
+            assert_eq!(items.len(), 12);
+            for item in items {
+                let fname = item
+                    .get("filename")
+                    .and_then(serde_json::Value::as_str)
+                    .unwrap_or("");
+                let exp_sha = item
+                    .get("sha256")
+                    .and_then(serde_json::Value::as_str)
+                    .unwrap_or("");
+                let raw = std::fs::read(std::path::Path::new(&real_dir).join(fname));
+                assert!(raw.is_ok(), "missing corpus wheel {fname}");
+                if let Ok(bytes) = raw {
+                    use sha2::{Digest, Sha256};
+                    let d = Sha256::digest(&bytes);
+                    let mut hex = String::with_capacity(64);
+                    for b in d {
+                        use std::fmt::Write;
+                        let _ = write!(&mut hex, "{b:02x}");
+                    }
+                    assert_eq!(
+                        hex, exp_sha,
+                        "SHA-256 mismatch in corpus_manifest.json for {fname}"
+                    );
+                }
+            }
+        }
+    }
     let catalog = PolicyCatalog::embedded();
     let stable_abi = StableAbiCatalog::embedded();
     assert!(catalog.is_ok() && stable_abi.is_ok());
