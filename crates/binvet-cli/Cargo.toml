@@ -7,9 +7,27 @@ rust-version.workspace = true
 license.workspace = true
 repository.workspace = true
 
+[lib]
+name = "binvet_cli"
+path = "src/lib.rs"
+
 [[bin]]
 name = "binvet"
 path = "src/main.rs"
 
 [lints]
 workspace = true
+
+[dependencies]
+anyhow.workspace = true
+binvet-archive.workspace = true
+binvet-diff.workspace = true
+binvet-elf.workspace = true
+binvet-policy.workspace = true
+binvet-pypi.workspace = true
+clap.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

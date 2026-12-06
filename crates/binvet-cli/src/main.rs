@@ -1,20 +1,13 @@
 //! Command-line entrypoint for `binvet`.
 
+use std::io::{self, Write};
+
 #[allow(clippy::exit)]
 fn main() {
-    std::process::exit(run());
-}
-
-fn run() -> i32 {
-    0
-}
-
-#[cfg(test)]
-mod tests {
-    use super::run;
-
-    #[test]
-    fn workspace_scaffold_runs_cleanly() {
-        assert_eq!(run(), 0);
-    }
+    let mut out = io::stdout().lock();
+    let mut err = io::stderr().lock();
+    let code = binvet_cli::execute_from_iter(std::env::args_os(), &mut out, &mut err);
+    let _ = out.flush();
+    let _ = err.flush();
+    std::process::exit(code);
 }

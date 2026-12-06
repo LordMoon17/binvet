@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/LordMoon17/binvet/blob/main/schema/report-v1.json",
+  "title": "binvet GateReport v1",
+  "description": "Structured compatibility and policy gate output emitted by `binvet check` and `binvet diff`.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "tool_version",
+    "verdict",
+    "package",
+    "baseline_version",
+    "candidate_version",
+    "baseline_wheel_count",
+    "candidate_wheel_count",
+    "comparisons",
+    "findings",
+    "unverified_runtime_dimensions"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "const": 1
+    },
+    "tool_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verdict": {
+      "type": "string",
+      "enum": [
+        "COMPATIBLE",
+        "STANDALONE_OK",
+        "REGRESSION_DETECTED"
+      ]
+    },
+    "package": {
+      "type": ["string", "null"]
+    },
+    "baseline_version": {
+      "type": ["string", "null"]
+    },
+    "candidate_version": {
+      "type": ["string", "null"]
+    },
+    "baseline_wheel_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "candidate_wheel_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "comparisons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "baseline_filename",
+          "candidate_filename",
+          "baseline_declared_floor",
+          "candidate_declared_floor",
+          "baseline_calculated_floor",
+          "candidate_calculated_floor",
+          "symbol_floor_deltas"
+        ],
+        "properties": {
+          "baseline_filename": { "type": ["string", "null"] },
+          "candidate_filename": { "type": "string" },
+          "baseline_declared_floor": { "type": ["string", "null"] },
+          "candidate_declared_floor": { "type": ["string", "null"] },
+          "baseline_calculated_floor": { "type": ["string", "null"] },
+          "candidate_calculated_floor": { "type": ["string", "null"] },
+          "symbol_floor_deltas": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "additionalProperties": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "code",
+          "severity",
+          "fail_policy",
+          "triggered_failure",
+          "artifact",
+          "binary_path",
+          "subject",
+          "message"
+        ],
+        "properties": {
+          "code": { "type": "string" },
+          "severity": {
+            "type": "string",
+            "enum": ["INFO", "WARN", "ERROR"]
+          },
+          "fail_policy": {
+            "type": ["string", "null"],
+            "enum": [
+              "matrix-drop",
+              "floor-bump",
+              "unvendored-dep",
+              "missing-pyinit",
+              "abi3-violation",
+              "soname-break",
+              "removed-export",
+              "broken-wheel",
+              null
+            ]
+          },
+          "triggered_failure": { "type": "boolean" },
+          "artifact": { "type": ["string", "null"] },
+          "binary_path": { "type": ["string", "null"] },
+          "subject": { "type": ["string", "null"] },
+          "message": { "type": "string" }
+        }
+      }
+    },
+    "unverified_runtime_dimensions": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}
