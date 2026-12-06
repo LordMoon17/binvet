@@ -1,0 +1,16 @@
+[package]
+name = "binvet-policy"
+description = "Static dl-load.c wheel resolver, manylinux/musllinux policies, and CPython abi3 verifier"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true

@@ -1,0 +1,35 @@
+{
+  "files": [
+    {
+      "file": "manylinux-policy.json",
+      "input_sha256": "104863eb197685edf6407a51ccde6cbd906be736efb959a991a60d102f1ccf96",
+      "license": "MIT",
+      "output_sha256": "8b2178c794bc64cefa0f193935c7fd726150dda8d97aa37c87caed5c9d14fac0",
+      "upstream_commit": "26d25b5fa7fff2fe976a7c7c00423dcdc1334349",
+      "upstream_path": "src/auditwheel/policy/manylinux-policy.json",
+      "upstream_repo": "https://github.com/pypa/auditwheel",
+      "upstream_tag": "6.8.2"
+    },
+    {
+      "file": "musllinux-policy.json",
+      "input_sha256": "672309ffe4e8d0c408cdfb35ebe4dc46a37a8f5b2e32b55151b30a147f1a865d",
+      "license": "MIT",
+      "output_sha256": "55af3d396eb49a6f630db6450d551cd7d941ec0880a25d3917f2c27eb6593108",
+      "upstream_commit": "26d25b5fa7fff2fe976a7c7c00423dcdc1334349",
+      "upstream_path": "src/auditwheel/policy/musllinux-policy.json",
+      "upstream_repo": "https://github.com/pypa/auditwheel",
+      "upstream_tag": "6.8.2"
+    },
+    {
+      "file": "cpython-stable-abi.json",
+      "input_sha256": "1ae07a111f5a3f5869df912cb44afb4f2ef9e49d889f84b4457c9ca3f5a402e5",
+      "license": "PSF-2.0",
+      "output_sha256": "6adb176d26fb523222d74dda145191dc6a8cd300f3b32cae9ba6205d2647ce62",
+      "upstream_commit": "5e58eaad7c58df58dfa8ea549c87996e01dd1077",
+      "upstream_path": "Misc/stable_abi.toml",
+      "upstream_repo": "https://github.com/python/cpython",
+      "upstream_tag": "v3.15.2"
+    }
+  ],
+  "schema_version": 1
+}

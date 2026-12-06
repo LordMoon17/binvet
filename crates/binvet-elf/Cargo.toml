@@ -1,0 +1,11 @@
+[package]
+name = "binvet-elf"
+description = "Safe ELF32/ELF64 dynamic linkage surface parser with extended numbering support"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true

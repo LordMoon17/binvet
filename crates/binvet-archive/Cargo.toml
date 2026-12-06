@@ -1,0 +1,11 @@
+[package]
+name = "binvet-archive"
+description = "Hardened ZIP/ZIP64 wheel reader and PEP 427 RECORD validator for binvet"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true

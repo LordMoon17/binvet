@@ -1,0 +1,6776 @@
+{
+  "schema_version": 1,
+  "source_commit": "5e58eaad7c58df58dfa8ea549c87996e01dd1077",
+  "source_tag": "v3.15.2",
+  "symbols": [
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyABIInfo_Check"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyAIter_Check"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyArg_Parse"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyArg_ParseTuple"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyArg_ParseTupleAndKeywords"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyArg_UnpackTuple"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyArg_VaParse"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyArg_VaParseTupleAndKeywords"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyArg_ValidateKeywordArguments"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyBaseObject_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyBool_FromLong"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyBool_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.11",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyBuffer_FillContiguousStrides"
+    },
+    {
+      "abi_only": false,
+      "added": "3.11",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyBuffer_FillInfo"
+    },
+    {
+      "abi_only": false,
+      "added": "3.11",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyBuffer_FromContiguous"
+    },
+    {
+      "abi_only": false,
+      "added": "3.11",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyBuffer_GetPointer"
+    },
+    {
+      "abi_only": false,
+      "added": "3.11",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyBuffer_IsContiguous"
+    },
+    {
+      "abi_only": false,
+      "added": "3.11",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyBuffer_Release"
+    },
+    {
+      "abi_only": false,
+      "added": "3.11",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyBuffer_SizeFromFormat"
+    },
+    {
+      "abi_only": false,
+      "added": "3.11",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyBuffer_ToContiguous"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyByteArrayIter_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyByteArray_AsString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyByteArray_Concat"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyByteArray_FromObject"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyByteArray_FromStringAndSize"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyByteArray_Resize"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyByteArray_Size"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyByteArray_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyBytesIter_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyBytes_AsString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyBytes_AsStringAndSize"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyBytes_Concat"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyBytes_ConcatAndDel"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyBytes_DecodeEscape"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyBytes_FromFormat"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyBytes_FromFormatV"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyBytes_FromObject"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyBytes_FromString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyBytes_FromStringAndSize"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyBytes_Repr"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyBytes_Size"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyBytes_Type"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCFunction_Call"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCFunction_GetFlags"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCFunction_GetFunction"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCFunction_GetSelf"
+    },
+    {
+      "abi_only": false,
+      "added": "3.4",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCFunction_New"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCFunction_NewEx"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyCFunction_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.9",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCMethod_New"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCallIter_New"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyCallIter_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCallable_Check"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCapsule_GetContext"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCapsule_GetDestructor"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCapsule_GetName"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCapsule_GetPointer"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCapsule_Import"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCapsule_IsValid"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCapsule_New"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCapsule_SetContext"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCapsule_SetDestructor"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCapsule_SetName"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCapsule_SetPointer"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyCapsule_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyClassMethodDescr_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCodec_BackslashReplaceErrors"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCodec_Decode"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCodec_Decoder"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCodec_Encode"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCodec_Encoder"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCodec_IgnoreErrors"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCodec_IncrementalDecoder"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCodec_IncrementalEncoder"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCodec_KnownEncoding"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCodec_LookupError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCodec_NameReplaceErrors"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCodec_Register"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCodec_RegisterError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCodec_ReplaceErrors"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCodec_StreamReader"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCodec_StreamWriter"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCodec_StrictErrors"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCodec_Unregister"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCodec_XMLCharRefReplaceErrors"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyComplex_FromDoubles"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyComplex_ImagAsDouble"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyComplex_RealAsDouble"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyComplex_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCriticalSection2_Begin"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCriticalSection2_End"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCriticalSection_Begin"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyCriticalSection_End"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyDescr_NewClassMethod"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyDescr_NewGetSet"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyDescr_NewMember"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyDescr_NewMethod"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyDictItems_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyDictIterItem_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyDictIterKey_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyDictIterValue_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyDictKeys_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyDictProxy_New"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyDictProxy_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.8",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyDictRevIterItem_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.8",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyDictRevIterKey_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.8",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyDictRevIterValue_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyDictValues_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyDict_Clear"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyDict_Contains"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyDict_Copy"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyDict_DelItem"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyDict_DelItemString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyDict_GetItem"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyDict_GetItemRef"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyDict_GetItemString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyDict_GetItemStringRef"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyDict_GetItemWithError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyDict_Items"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyDict_Keys"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyDict_Merge"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyDict_MergeFromSeq2"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyDict_New"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyDict_Next"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyDict_SetDefaultRef"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyDict_SetItem"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyDict_SetItemString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyDict_Size"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyDict_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyDict_Update"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyDict_Values"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyEllipsis_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyEnum_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_BadArgument"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_BadInternalCall"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_CheckSignals"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_Clear"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_Display"
+    },
+    {
+      "abi_only": false,
+      "added": "3.12",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_DisplayException"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_ExceptionMatches"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_Fetch"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_Format"
+    },
+    {
+      "abi_only": false,
+      "added": "3.5",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_FormatV"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_GetExcInfo"
+    },
+    {
+      "abi_only": false,
+      "added": "3.11",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_GetHandledException"
+    },
+    {
+      "abi_only": false,
+      "added": "3.12",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_GetRaisedException"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_GivenExceptionMatches"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_NewException"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_NewExceptionWithDoc"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_NoMemory"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_NormalizeException"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_Occurred"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_Print"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_PrintEx"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_ProgramText"
+    },
+    {
+      "abi_only": false,
+      "added": "3.6",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_ResourceWarning"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_Restore"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": "MS_WINDOWS",
+      "kind": "function",
+      "name": "PyErr_SetExcFromWindowsErr"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": "MS_WINDOWS",
+      "kind": "function",
+      "name": "PyErr_SetExcFromWindowsErrWithFilename"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": "MS_WINDOWS",
+      "kind": "function",
+      "name": "PyErr_SetExcFromWindowsErrWithFilenameObject"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": "MS_WINDOWS",
+      "kind": "function",
+      "name": "PyErr_SetExcFromWindowsErrWithFilenameObjects"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_SetExcInfo"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_SetFromErrno"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_SetFromErrnoWithFilename"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_SetFromErrnoWithFilenameObject"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_SetFromErrnoWithFilenameObjects"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": "MS_WINDOWS",
+      "kind": "function",
+      "name": "PyErr_SetFromWindowsErr"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": "MS_WINDOWS",
+      "kind": "function",
+      "name": "PyErr_SetFromWindowsErrWithFilename"
+    },
+    {
+      "abi_only": false,
+      "added": "3.11",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_SetHandledException"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_SetImportError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.6",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_SetImportErrorSubclass"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_SetInterrupt"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_SetInterruptEx"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_SetNone"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_SetObject"
+    },
+    {
+      "abi_only": false,
+      "added": "3.12",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_SetRaisedException"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_SetString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_SyntaxLocation"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_SyntaxLocationEx"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_WarnEx"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_WarnExplicit"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_WarnFormat"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyErr_WriteUnraisable"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyEval_AcquireLock"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyEval_AcquireThread"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyEval_CallFunction"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyEval_CallMethod"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyEval_CallObjectWithKeywords"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyEval_EvalCode"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyEval_EvalCodeEx"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyEval_EvalFrame"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyEval_EvalFrameEx"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyEval_GetBuiltins"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyEval_GetFrame"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyEval_GetFrameBuiltins"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyEval_GetFrameGlobals"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyEval_GetFrameLocals"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyEval_GetFuncDesc"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyEval_GetFuncName"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyEval_GetGlobals"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyEval_GetLocals"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyEval_InitThreads"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyEval_ReleaseLock"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyEval_ReleaseThread"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyEval_RestoreThread"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyEval_SaveThread"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyEval_ThreadsInitialized"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_ArithmeticError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_AssertionError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_AttributeError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_BaseException"
+    },
+    {
+      "abi_only": false,
+      "added": "3.11",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_BaseExceptionGroup"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_BlockingIOError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_BrokenPipeError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_BufferError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_BytesWarning"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_ChildProcessError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_ConnectionAbortedError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_ConnectionError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_ConnectionRefusedError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_ConnectionResetError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_DeprecationWarning"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_EOFError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_EncodingWarning"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_EnvironmentError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_Exception"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_FileExistsError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_FileNotFoundError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_FloatingPointError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_FutureWarning"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_GeneratorExit"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_IOError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_ImportError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_ImportWarning"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_IndentationError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_IndexError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_InterruptedError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_IsADirectoryError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_KeyError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_KeyboardInterrupt"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_LookupError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_MemoryError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.6",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_ModuleNotFoundError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_NameError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_NotADirectoryError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_NotImplementedError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_OSError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_OverflowError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_PendingDeprecationWarning"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_PermissionError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_ProcessLookupError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_RecursionError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_ReferenceError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_ResourceWarning"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_RuntimeError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_RuntimeWarning"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_StopAsyncIteration"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_StopIteration"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_SyntaxError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_SyntaxWarning"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_SystemError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_SystemExit"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_TabError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_TimeoutError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_TypeError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_UnboundLocalError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_UnicodeDecodeError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_UnicodeEncodeError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_UnicodeError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_UnicodeTranslateError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_UnicodeWarning"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_UserWarning"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_ValueError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_Warning"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": "MS_WINDOWS",
+      "kind": "data",
+      "name": "PyExc_WindowsError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyExc_ZeroDivisionError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.8",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyExceptionClass_Name"
+    },
+    {
+      "abi_only": false,
+      "added": "3.12",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyException_GetArgs"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyException_GetCause"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyException_GetContext"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyException_GetTraceback"
+    },
+    {
+      "abi_only": false,
+      "added": "3.12",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyException_SetArgs"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyException_SetCause"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyException_SetContext"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyException_SetTraceback"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyFile_FromFd"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyFile_GetLine"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyFile_WriteObject"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyFile_WriteString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyFilter_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyFloat_AsDouble"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyFloat_FromDouble"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyFloat_FromString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyFloat_GetInfo"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyFloat_GetMax"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyFloat_GetMin"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyFloat_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyFrame_GetCode"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyFrame_GetLineNumber"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyFrozenSet_New"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyFrozenSet_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyGC_Collect"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyGC_Disable"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyGC_Enable"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyGC_IsEnabled"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyGILState_Ensure"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyGILState_GetThisThreadState"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyGILState_Release"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyGetSetDescr_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyImport_AddModule"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyImport_AddModuleObject"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyImport_AddModuleRef"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyImport_AppendInittab"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyImport_ExecCodeModule"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyImport_ExecCodeModuleEx"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyImport_ExecCodeModuleObject"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyImport_ExecCodeModuleWithPathnames"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyImport_GetImporter"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyImport_GetMagicNumber"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyImport_GetMagicTag"
+    },
+    {
+      "abi_only": false,
+      "added": "3.8",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyImport_GetModule"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyImport_GetModuleDict"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyImport_Import"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyImport_ImportFrozenModule"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyImport_ImportFrozenModuleObject"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyImport_ImportModule"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyImport_ImportModuleLevel"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyImport_ImportModuleLevelObject"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyImport_ImportModuleNoBlock"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyImport_ReloadModule"
+    },
+    {
+      "abi_only": false,
+      "added": "3.8",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyIndex_Check"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyInterpreterGuard_Close"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyInterpreterGuard_FromCurrent"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyInterpreterGuard_FromView"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyInterpreterState_Clear"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyInterpreterState_Delete"
+    },
+    {
+      "abi_only": false,
+      "added": "3.9",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyInterpreterState_Get"
+    },
+    {
+      "abi_only": false,
+      "added": "3.8",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyInterpreterState_GetDict"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyInterpreterState_GetID"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyInterpreterState_New"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyInterpreterView_Close"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyInterpreterView_FromCurrent"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyInterpreterView_FromMain"
+    },
+    {
+      "abi_only": false,
+      "added": "3.8",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyIter_Check"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyIter_Next"
+    },
+    {
+      "abi_only": false,
+      "added": "3.14",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyIter_NextItem"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyIter_Send"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyListIter_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyListRevIter_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyList_Append"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyList_AsTuple"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyList_GetItem"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyList_GetItemRef"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyList_GetSlice"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyList_Insert"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyList_New"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyList_Reverse"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyList_SetItem"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyList_SetSlice"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyList_Size"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyList_Sort"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyList_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyLongRangeIter_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLongWriter_Create"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLongWriter_Discard"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLongWriter_Finish"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_AsDouble"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_AsInt"
+    },
+    {
+      "abi_only": false,
+      "added": "3.14",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_AsInt32"
+    },
+    {
+      "abi_only": false,
+      "added": "3.14",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_AsInt64"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_AsLong"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_AsLongAndOverflow"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_AsLongLong"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_AsLongLongAndOverflow"
+    },
+    {
+      "abi_only": false,
+      "added": "3.14",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_AsNativeBytes"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_AsSize_t"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_AsSsize_t"
+    },
+    {
+      "abi_only": false,
+      "added": "3.14",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_AsUInt32"
+    },
+    {
+      "abi_only": false,
+      "added": "3.14",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_AsUInt64"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_AsUnsignedLong"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_AsUnsignedLongLong"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_AsUnsignedLongLongMask"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_AsUnsignedLongMask"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_AsVoidPtr"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_Export"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_FreeExport"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_FromDouble"
+    },
+    {
+      "abi_only": false,
+      "added": "3.14",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_FromInt32"
+    },
+    {
+      "abi_only": false,
+      "added": "3.14",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_FromInt64"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_FromLong"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_FromLongLong"
+    },
+    {
+      "abi_only": false,
+      "added": "3.14",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_FromNativeBytes"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_FromSize_t"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_FromSsize_t"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_FromString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.14",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_FromUInt32"
+    },
+    {
+      "abi_only": false,
+      "added": "3.14",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_FromUInt64"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_FromUnsignedLong"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_FromUnsignedLongLong"
+    },
+    {
+      "abi_only": false,
+      "added": "3.14",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_FromUnsignedNativeBytes"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_FromVoidPtr"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_GetInfo"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyLong_GetNativeLayout"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyLong_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyMap_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMapping_Check"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMapping_GetItemString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMapping_GetOptionalItem"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMapping_GetOptionalItemString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMapping_HasKey"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMapping_HasKeyString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMapping_HasKeyStringWithError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMapping_HasKeyWithError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMapping_Items"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMapping_Keys"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMapping_Length"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMapping_SetItemString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMapping_Size"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMapping_Values"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMarshal_ReadObjectFromString"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMarshal_WriteObjectToString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMem_Calloc"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMem_Free"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMem_Malloc"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMem_RawCalloc"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMem_RawFree"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMem_RawMalloc"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMem_RawRealloc"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMem_Realloc"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyMemberDescr_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMember_GetOne"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMember_SetOne"
+    },
+    {
+      "abi_only": false,
+      "added": "3.11",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMemoryView_FromBuffer"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMemoryView_FromMemory"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMemoryView_FromObject"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyMemoryView_GetContiguous"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyMemoryView_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyMethodDescr_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.5",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyModuleDef_Init"
+    },
+    {
+      "abi_only": false,
+      "added": "3.5",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyModuleDef_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyModule_Add"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyModule_AddFunctions"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyModule_AddIntConstant"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyModule_AddObject"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyModule_AddObjectRef"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyModule_AddStringConstant"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyModule_AddType"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyModule_Create2"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyModule_Exec"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyModule_ExecDef"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyModule_FromDefAndSpec2"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyModule_FromSlotsAndSpec"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyModule_GetDef"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyModule_GetDict"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyModule_GetFilename"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyModule_GetFilenameObject"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyModule_GetName"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyModule_GetNameObject"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyModule_GetState"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyModule_GetStateSize"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyModule_GetState_DuringGC"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyModule_GetToken"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyModule_GetToken_DuringGC"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyModule_New"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyModule_NewObject"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyModule_SetDocString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyModule_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_Absolute"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_Add"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_And"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_AsSsize_t"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_Check"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_Divmod"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_Float"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_FloorDivide"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_InPlaceAdd"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_InPlaceAnd"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_InPlaceFloorDivide"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_InPlaceLshift"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_InPlaceMatrixMultiply"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_InPlaceMultiply"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_InPlaceOr"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_InPlacePower"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_InPlaceRemainder"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_InPlaceRshift"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_InPlaceSubtract"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_InPlaceTrueDivide"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_InPlaceXor"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_Index"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_Invert"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_Long"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_Lshift"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_MatrixMultiply"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_Multiply"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_Negative"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_Or"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_Positive"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_Power"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_Remainder"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_Rshift"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_Subtract"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_ToBase"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_TrueDivide"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyNumber_Xor"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": "HAVE_FORK",
+      "kind": "function",
+      "name": "PyOS_AfterFork"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": "HAVE_FORK",
+      "kind": "function",
+      "name": "PyOS_AfterFork_Child"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": "HAVE_FORK",
+      "kind": "function",
+      "name": "PyOS_AfterFork_Parent"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": "HAVE_FORK",
+      "kind": "function",
+      "name": "PyOS_BeforeFork"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": "USE_STACKCHECK",
+      "kind": "function",
+      "name": "PyOS_CheckStack"
+    },
+    {
+      "abi_only": false,
+      "added": "3.6",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyOS_FSPath"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyOS_InputHook"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyOS_InterruptOccurred"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyOS_double_to_string"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyOS_getsig"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyOS_mystricmp"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyOS_mystrnicmp"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyOS_setsig"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyOS_snprintf"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyOS_string_to_double"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyOS_strtol"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyOS_strtoul"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyOS_vsnprintf"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_ASCII"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_AsCharBuffer"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_AsFileDescriptor"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_AsReadBuffer"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_AsWriteBuffer"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_Bytes"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_Call"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_CallFinalizerFromDealloc"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_CallFunction"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_CallFunctionObjArgs"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_CallMethod"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_CallMethodObjArgs"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_CallNoArgs"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_CallObject"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_Calloc"
+    },
+    {
+      "abi_only": false,
+      "added": "3.11",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_CheckBuffer"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_CheckReadBuffer"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_ClearWeakRefs"
+    },
+    {
+      "abi_only": false,
+      "added": "3.11",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_CopyData"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_DelAttr"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_DelAttrString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_DelItem"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_DelItemString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_Dir"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_Format"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_Free"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_GC_Del"
+    },
+    {
+      "abi_only": false,
+      "added": "3.9",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_GC_IsFinalized"
+    },
+    {
+      "abi_only": false,
+      "added": "3.9",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_GC_IsTracked"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_GC_Track"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_GC_UnTrack"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_GenericGetAttr"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_GenericGetDict"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_GenericSetAttr"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_GenericSetDict"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_GetAIter"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_GetAttr"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_GetAttrString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.11",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_GetBuffer"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_GetItem"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_GetIter"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_GetOptionalAttr"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_GetOptionalAttrString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.12",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_GetTypeData"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_GetTypeData_DuringGC"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_HasAttr"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_HasAttrString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_HasAttrStringWithError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_HasAttrWithError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_Hash"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_HashNotImplemented"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_Init"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_InitVar"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_IsInstance"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_IsSubclass"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_IsTrue"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_Length"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_Malloc"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_Not"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_Realloc"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_Repr"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_RichCompare"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_RichCompareBool"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_SelfIter"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_SetAttr"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_SetAttrString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_SetItem"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_Size"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_Str"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.12",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_Vectorcall"
+    },
+    {
+      "abi_only": false,
+      "added": "3.12",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyObject_VectorcallMethod"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyProperty_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyRangeIter_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyRange_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyReversed_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySeqIter_New"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PySeqIter_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySequence_Check"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySequence_Concat"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySequence_Contains"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySequence_Count"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySequence_DelItem"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySequence_DelSlice"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySequence_Fast"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySequence_GetItem"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySequence_GetSlice"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySequence_In"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySequence_InPlaceConcat"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySequence_InPlaceRepeat"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySequence_Index"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySequence_Length"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySequence_List"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySequence_Repeat"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySequence_SetItem"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySequence_SetSlice"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySequence_Size"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySequence_Tuple"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PySetIter_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySet_Add"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySet_Clear"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySet_Contains"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySet_Discard"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySet_New"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySet_Pop"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySet_Size"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PySet_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySlice_AdjustIndices"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySlice_GetIndices"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySlice_GetIndicesEx"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySlice_New"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PySlice_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySlice_Unpack"
+    },
+    {
+      "abi_only": false,
+      "added": "3.3",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyState_AddModule"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyState_FindModule"
+    },
+    {
+      "abi_only": false,
+      "added": "3.3",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyState_RemoveModule"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyStructSequence_GetItem"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyStructSequence_New"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyStructSequence_NewType"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyStructSequence_SetItem"
+    },
+    {
+      "abi_only": false,
+      "added": "3.11",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyStructSequence_UnnamedField"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PySuper_Type"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySys_AddWarnOption"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySys_AddWarnOptionUnicode"
+    },
+    {
+      "abi_only": true,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySys_AddXOption"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySys_Audit"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySys_AuditTuple"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySys_FormatStderr"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySys_FormatStdout"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySys_GetAttr"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySys_GetAttrString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySys_GetObject"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySys_GetOptionalAttr"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySys_GetOptionalAttrString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySys_GetXOptions"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySys_HasWarnOptions"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySys_ResetWarnOptions"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySys_SetArgv"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySys_SetArgvEx"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySys_SetObject"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySys_SetPath"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySys_WriteStderr"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PySys_WriteStdout"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThreadState_Clear"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThreadState_Delete"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThreadState_DeleteCurrent"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThreadState_Ensure"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThreadState_EnsureFromView"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThreadState_Get"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThreadState_GetDict"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThreadState_GetFrame"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThreadState_GetID"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThreadState_GetInterpreter"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThreadState_New"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThreadState_Release"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThreadState_SetAsyncExc"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThreadState_Swap"
+    },
+    {
+      "abi_only": false,
+      "added": "3.3",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThread_GetInfo"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThread_ReInitTLS"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThread_acquire_lock"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThread_acquire_lock_timed"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThread_allocate_lock"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThread_create_key"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThread_delete_key"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThread_delete_key_value"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThread_exit_thread"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThread_free_lock"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThread_get_key_value"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThread_get_stacksize"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThread_get_thread_ident"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": "PY_HAVE_THREAD_NATIVE_ID",
+      "kind": "function",
+      "name": "PyThread_get_thread_native_id"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThread_init_thread"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThread_release_lock"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThread_set_key_value"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThread_set_stacksize"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThread_start_new_thread"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThread_tss_alloc"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThread_tss_create"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThread_tss_delete"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThread_tss_free"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThread_tss_get"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThread_tss_is_created"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyThread_tss_set"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyTraceBack_Here"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyTraceBack_Print"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyTraceBack_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyTupleIter_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyTuple_GetItem"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyTuple_GetSlice"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyTuple_New"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyTuple_Pack"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyTuple_SetItem"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyTuple_Size"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyTuple_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyType_ClearCache"
+    },
+    {
+      "abi_only": false,
+      "added": "3.14",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyType_Freeze"
+    },
+    {
+      "abi_only": false,
+      "added": "3.12",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyType_FromMetaclass"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyType_FromModuleAndSpec"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyType_FromSlots"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyType_FromSpec"
+    },
+    {
+      "abi_only": false,
+      "added": "3.3",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyType_FromSpecWithBases"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyType_GenericAlloc"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyType_GenericNew"
+    },
+    {
+      "abi_only": false,
+      "added": "3.14",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyType_GetBaseByToken"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyType_GetBaseByToken_DuringGC"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyType_GetFlags"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyType_GetFullyQualifiedName"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyType_GetModule"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyType_GetModuleByDef"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyType_GetModuleByToken"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyType_GetModuleByToken_DuringGC"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyType_GetModuleName"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyType_GetModuleState"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyType_GetModuleState_DuringGC"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyType_GetModule_DuringGC"
+    },
+    {
+      "abi_only": false,
+      "added": "3.11",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyType_GetName"
+    },
+    {
+      "abi_only": false,
+      "added": "3.11",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyType_GetQualName"
+    },
+    {
+      "abi_only": false,
+      "added": "3.4",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyType_GetSlot"
+    },
+    {
+      "abi_only": false,
+      "added": "3.12",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyType_GetTypeDataSize"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyType_IsSubtype"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyType_Modified"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyType_Ready"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyType_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicodeDecodeError_Create"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicodeDecodeError_GetEncoding"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicodeDecodeError_GetEnd"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicodeDecodeError_GetObject"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicodeDecodeError_GetReason"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicodeDecodeError_GetStart"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicodeDecodeError_SetEnd"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicodeDecodeError_SetReason"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicodeDecodeError_SetStart"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicodeEncodeError_GetEncoding"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicodeEncodeError_GetEnd"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicodeEncodeError_GetObject"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicodeEncodeError_GetReason"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicodeEncodeError_GetStart"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicodeEncodeError_SetEnd"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicodeEncodeError_SetReason"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicodeEncodeError_SetStart"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyUnicodeIter_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicodeTranslateError_GetEnd"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicodeTranslateError_GetObject"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicodeTranslateError_GetReason"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicodeTranslateError_GetStart"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicodeTranslateError_SetEnd"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicodeTranslateError_SetReason"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicodeTranslateError_SetStart"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_Append"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_AppendAndDel"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_AsASCIIString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_AsCharmapString"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_AsDecodedObject"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_AsDecodedUnicode"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_AsEncodedObject"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_AsEncodedString"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_AsEncodedUnicode"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_AsLatin1String"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": "MS_WINDOWS",
+      "kind": "function",
+      "name": "PyUnicode_AsMBCSString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_AsRawUnicodeEscapeString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_AsUCS4"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_AsUCS4Copy"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_AsUTF16String"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_AsUTF32String"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_AsUTF8AndSize"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_AsUTF8String"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_AsUnicodeEscapeString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_AsWideChar"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_AsWideCharString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_BuildEncodingMap"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_Compare"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_CompareWithASCIIString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_Concat"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_Contains"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_Count"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_Decode"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_DecodeASCII"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_DecodeCharmap"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": "MS_WINDOWS",
+      "kind": "function",
+      "name": "PyUnicode_DecodeCodePageStateful"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_DecodeFSDefault"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_DecodeFSDefaultAndSize"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_DecodeLatin1"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_DecodeLocale"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_DecodeLocaleAndSize"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": "MS_WINDOWS",
+      "kind": "function",
+      "name": "PyUnicode_DecodeMBCS"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": "MS_WINDOWS",
+      "kind": "function",
+      "name": "PyUnicode_DecodeMBCSStateful"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_DecodeRawUnicodeEscape"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_DecodeUTF16"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_DecodeUTF16Stateful"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_DecodeUTF32"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_DecodeUTF32Stateful"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_DecodeUTF7"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_DecodeUTF7Stateful"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_DecodeUTF8"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_DecodeUTF8Stateful"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_DecodeUnicodeEscape"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": "MS_WINDOWS",
+      "kind": "function",
+      "name": "PyUnicode_EncodeCodePage"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_EncodeFSDefault"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_EncodeLocale"
+    },
+    {
+      "abi_only": false,
+      "added": "3.14",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_Equal"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_EqualToUTF8"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_EqualToUTF8AndSize"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_FSConverter"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_FSDecoder"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_Find"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_FindChar"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_Format"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_FromEncodedObject"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_FromFormat"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_FromFormatV"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_FromObject"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_FromOrdinal"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_FromString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_FromStringAndSize"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_FromWideChar"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_GetDefaultEncoding"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_GetLength"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_GetSize"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_InternFromString"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_InternImmortal"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_InternInPlace"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_IsIdentifier"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_Join"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_Partition"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_RPartition"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_RSplit"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_ReadChar"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_Replace"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_Resize"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_RichCompare"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_Split"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_Splitlines"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_Substring"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_Tailmatch"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_Translate"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyUnicode_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyUnicode_WriteChar"
+    },
+    {
+      "abi_only": false,
+      "added": "3.12",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyVectorcall_Call"
+    },
+    {
+      "abi_only": false,
+      "added": "3.12",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyVectorcall_NARGS"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyWeakref_GetObject"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyWeakref_GetRef"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyWeakref_NewProxy"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyWeakref_NewRef"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyWrapperDescr_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "PyWrapper_New"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "PyZip_Type"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_AddPendingCall"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_AtExit"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_BuildValue"
+    },
+    {
+      "abi_only": false,
+      "added": "3.8",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_BytesMain"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_CompileString"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_DecRef"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_DecodeLocale"
+    },
+    {
+      "abi_only": false,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_EncodeLocale"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_EndInterpreter"
+    },
+    {
+      "abi_only": false,
+      "added": "3.9",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_EnterRecursiveCall"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_Exit"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_FatalError"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "data",
+      "name": "Py_FileSystemDefaultEncodeErrors"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "Py_FileSystemDefaultEncoding"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_Finalize"
+    },
+    {
+      "abi_only": false,
+      "added": "3.6",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_FinalizeEx"
+    },
+    {
+      "abi_only": false,
+      "added": "3.9",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_GenericAlias"
+    },
+    {
+      "abi_only": false,
+      "added": "3.9",
+      "ifdef": null,
+      "kind": "data",
+      "name": "Py_GenericAliasType"
+    },
+    {
+      "abi_only": true,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_GetArgcArgv"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_GetBuildInfo"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_GetCompiler"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_GetConstant"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_GetConstantBorrowed"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_GetCopyright"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_GetExecPrefix"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_GetPath"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_GetPlatform"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_GetPrefix"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_GetProgramFullPath"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_GetProgramName"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_GetPythonHome"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_GetRecursionLimit"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_GetVersion"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "Py_HasFileSystemDefaultEncoding"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_IS_TYPE"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_IncRef"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_Initialize"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_InitializeEx"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_Is"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_IsFalse"
+    },
+    {
+      "abi_only": false,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_IsFinalizing"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_IsInitialized"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_IsNone"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_IsTrue"
+    },
+    {
+      "abi_only": false,
+      "added": "3.9",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_LeaveRecursiveCall"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_Main"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_MakePendingCalls"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_NewInterpreter"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_NewRef"
+    },
+    {
+      "abi_only": false,
+      "added": "3.14",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_PACK_FULL_VERSION"
+    },
+    {
+      "abi_only": false,
+      "added": "3.14",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_PACK_VERSION"
+    },
+    {
+      "abi_only": false,
+      "added": "3.14",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_REFCNT"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_ReprEnter"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_ReprLeave"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_SET_SIZE"
+    },
+    {
+      "abi_only": false,
+      "added": "3.15",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_SIZE"
+    },
+    {
+      "abi_only": true,
+      "added": "3.7",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_SetPath"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_SetProgramName"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_SetPythonHome"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_SetRecursionLimit"
+    },
+    {
+      "abi_only": false,
+      "added": "3.14",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_TYPE"
+    },
+    {
+      "abi_only": false,
+      "added": "3.8",
+      "ifdef": null,
+      "kind": "data",
+      "name": "Py_UTF8Mode"
+    },
+    {
+      "abi_only": false,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_VaBuildValue"
+    },
+    {
+      "abi_only": false,
+      "added": "3.11",
+      "ifdef": null,
+      "kind": "data",
+      "name": "Py_Version"
+    },
+    {
+      "abi_only": false,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "Py_XNewRef"
+    },
+    {
+      "abi_only": true,
+      "added": "3.3",
+      "ifdef": null,
+      "kind": "function",
+      "name": "_PyArg_ParseTupleAndKeywords_SizeT"
+    },
+    {
+      "abi_only": true,
+      "added": "3.3",
+      "ifdef": null,
+      "kind": "function",
+      "name": "_PyArg_ParseTuple_SizeT"
+    },
+    {
+      "abi_only": true,
+      "added": "3.3",
+      "ifdef": null,
+      "kind": "function",
+      "name": "_PyArg_Parse_SizeT"
+    },
+    {
+      "abi_only": true,
+      "added": "3.3",
+      "ifdef": null,
+      "kind": "function",
+      "name": "_PyArg_VaParseTupleAndKeywords_SizeT"
+    },
+    {
+      "abi_only": true,
+      "added": "3.3",
+      "ifdef": null,
+      "kind": "function",
+      "name": "_PyArg_VaParse_SizeT"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "_PyErr_BadInternalCall"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "_PyObject_CallFunction_SizeT"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "_PyObject_CallMethod_SizeT"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "_PyObject_GC_New"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "_PyObject_GC_NewVar"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "_PyObject_GC_Resize"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "_PyObject_New"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "_PyObject_NewVar"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "_PyState_AddModule"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "_PyThreadState_Init"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "_PyThreadState_Prealloc"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "_PyWeakref_CallableProxyType"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "_PyWeakref_ProxyType"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "_PyWeakref_RefType"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "_Py_BuildValue_SizeT"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "_Py_CheckRecursiveCall"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "_Py_Dealloc"
+    },
+    {
+      "abi_only": true,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "_Py_DecRef"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "_Py_EllipsisObject"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "_Py_FalseStruct"
+    },
+    {
+      "abi_only": true,
+      "added": "3.10",
+      "ifdef": null,
+      "kind": "function",
+      "name": "_Py_IncRef"
+    },
+    {
+      "abi_only": true,
+      "added": "3.10",
+      "ifdef": "Py_REF_DEBUG",
+      "kind": "function",
+      "name": "_Py_NegativeRefcount"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "_Py_NoneStruct"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "_Py_NotImplementedStruct"
+    },
+    {
+      "abi_only": true,
+      "added": "3.10",
+      "ifdef": "Py_REF_DEBUG",
+      "kind": "data",
+      "name": "_Py_RefTotal"
+    },
+    {
+      "abi_only": true,
+      "added": "3.13",
+      "ifdef": null,
+      "kind": "function",
+      "name": "_Py_SetRefcnt"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "_Py_SwappedOp"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "data",
+      "name": "_Py_TrueStruct"
+    },
+    {
+      "abi_only": true,
+      "added": "3.2",
+      "ifdef": null,
+      "kind": "function",
+      "name": "_Py_VaBuildValue_SizeT"
+    }
+  ]
+}

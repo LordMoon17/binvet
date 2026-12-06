@@ -1,0 +1,32 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/binvet-archive",
+    "crates/binvet-elf",
+    "crates/binvet-policy",
+    "crates/binvet-diff",
+    "crates/binvet-pypi",
+    "crates/binvet-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.80"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/LordMoon17/binvet"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+indexing_slicing = "deny"
+exit = "deny"
+
+[workspace.dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.11"

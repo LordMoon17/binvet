@@ -1,0 +1,11 @@
+[package]
+name = "binvet-pypi"
+description = "PEP 691 Simple API client with mandatory full-artifact SHA-256 verification and local cache"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
