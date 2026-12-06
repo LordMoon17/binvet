@@ -1,5 +1,25 @@
 //! Static dependency classification, `manylinux`/`musllinux` floors, and `abi3` checks.
 
+pub mod abi3;
+pub mod dl_load;
+pub mod policy_tables;
+pub mod wheel_eval;
+
+pub use abi3::{parse_cpython_tag_floor, Abi3Violation, Abi3ViolationKind, StableAbiCatalog};
+pub use dl_load::{
+    classify_binary_role, resolve_wheel_dependencies, BinaryRole, ClassifiedDependency,
+    DependencyCategory, DependencyStatusCode, PolicyFinding, PolicyFindingCode, PolicySeverity,
+};
+pub use policy_tables::{
+    is_canonical_dynamic_loader, musl_arch_sonames, ParsedPlatformTag, PolicyCatalog, PolicyError,
+    RawPolicyProfile,
+};
+pub use wheel_eval::{
+    compare_dotted_ints, compute_max_symbol_versions, evaluate_standalone_elf, evaluate_wheel,
+    is_legacy_crt_bookkeeping_symbol, CalculatedAbiFloor, ConstrainingSymbol, DeclaredLinuxFloor,
+    EvaluatedBinary, WheelPolicyEvaluation,
+};
+
 use serde::Deserialize;
 
 /// Embedded `PEP 600` `manylinux-policy.json` (`pypa/auditwheel` 6.8.2, MIT).

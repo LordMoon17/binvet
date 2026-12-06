@@ -40,9 +40,12 @@ dependencies = [
 name = "binvet-policy"
 version = "0.1.0"
 dependencies = [
+ "binvet-archive",
+ "binvet-elf",
  "serde",
  "serde_json",
  "sha2",
+ "thiserror",
 ]
 
 [[package]]
