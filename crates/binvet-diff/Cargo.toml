@@ -9,3 +9,10 @@ repository.workspace = true
 
 [lints]
 workspace = true
+
+[dependencies]
+binvet-archive.workspace = true
+binvet-elf.workspace = true
+binvet-policy.workspace = true
+serde.workspace = true
+thiserror.workspace = true

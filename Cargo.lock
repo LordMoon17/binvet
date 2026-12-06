@@ -25,6 +25,13 @@ version = "0.1.0"
 [[package]]
 name = "binvet-diff"
 version = "0.1.0"
+dependencies = [
+ "binvet-archive",
+ "binvet-elf",
+ "binvet-policy",
+ "serde",
+ "thiserror",
+]
 
 [[package]]
 name = "binvet-elf"
