@@ -18,24 +18,44 @@ permissions:
 
 jobs:
   adversarial-campaigns:
-    name: ZIP/ZIP64 & ELF Adversarial Campaigns
+    name: ZIP/ZIP64 & ELF Adversarial Campaigns (<64 MiB RSS Gate)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
 
-      - name: Run 150k+ ZIP64 & ELF mutation/truncation tests with RSS check
+      - name: Compile adversarial test binaries (excluding rustc from RSS measurement)
         run: |
-          /usr/bin/time -v cargo test --locked --release -p binvet-archive --test adversarial_zip
-          /usr/bin/time -v cargo test --locked --release -p binvet-elf --test elf_adversarial_and_parity
+          cargo test --no-run --locked --release -p binvet-archive --test adversarial_zip
+          cargo test --no-run --locked --release -p binvet-elf --test elf_adversarial_and_parity
+
+      - name: Execute 150k+ mutation/truncation campaigns and enforce <= 64 MiB RSS
+        run: |
+          set -euo pipefail
+          ZIP_BIN=$(find target/release/deps -maxdepth 1 -type f -executable -name 'adversarial_zip-*' | head -n 1)
+          ELF_BIN=$(find target/release/deps -maxdepth 1 -type f -executable -name 'elf_adversarial_and_parity-*' | head -n 1)
+          test -n "$ZIP_BIN"
+          test -n "$ELF_BIN"
+
+          /usr/bin/time -v "$ZIP_BIN" --test-threads=1 2> zip_time.log
+          cat zip_time.log
+          ZIP_RSS_KB=$(awk -F': ' '/Maximum resident set size/ {print $2}' zip_time.log)
+          echo "binvet-archive peak RSS: ${ZIP_RSS_KB} KiB (limit: 65536 KiB)"
+          test "$ZIP_RSS_KB" -le 65536
+
+          /usr/bin/time -v "$ELF_BIN" --test-threads=1 2> elf_time.log
+          cat elf_time.log
+          ELF_RSS_KB=$(awk -F': ' '/Maximum resident set size/ {print $2}' elf_time.log)
+          echo "binvet-elf peak RSS: ${ELF_RSS_KB} KiB (limit: 65536 KiB)"
+          test "$ELF_RSS_KB" -le 65536
 
   live-pypi-smoke:
     name: Optional Live PyPI Smoke Test
     if: ${{ github.event_name == 'workflow_dispatch' && inputs.run_live_pypi_smoke == true }}
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
 
